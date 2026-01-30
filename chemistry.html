@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Technology Reference</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f9;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2980b9;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        h3 {
+            color: #d35400;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f8f9fa;
+        }
+        .formula {
+            background-color: #fff3e0;
+            padding: 15px;
+            border-left: 5px solid #ff9800;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 10px 0;
+        }
+        .highlight {
+            color: #c0392b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Water Chemistry & Softening</h1>
+    <p>Hardness, EDTA Titration, and Lime-Soda Processes</p>
+</header>
+
+<div class="section">
+    <h2>1. Hardness of Water</h2>
+    <p>Hardness is the concentration of multivalent metallic cations (mostly Ca<sup>2+</sup> and Mg<sup>2+</sup>) that prevent soap from lathering.</p>
+    
+    <h3>Types of Hardness</h3>
+    <table>
+        <tr>
+            <th>Type</th>
+            <th>Caused By</th>
+            <th>Removal Method</th>
+        </tr>
+        <tr>
+            <td><strong>Temporary</strong></td>
+            <td>Bicarbonates of Ca and Mg</td>
+            <td>Boiling, Clark's Process</td>
+        </tr>
+        <tr>
+            <td><strong>Permanent</strong></td>
+            <td>Chlorides and Sulfates of Ca and Mg</td>
+            <td>Ion Exchange, Zeolite, Soda Ash</td>
+        </tr>
+    </table>
+    <p><strong>Common Units:</strong> ppm (mg/L), Degree Clark, Degree French.</p>
+</div>
+
+<div class="section">
+    <h2>2. EDTA Method (Complexometric Titration)</h2>
+    <h3>Principle</h3>
+    <p>EDTA (Ethylene Diamine Tetra Acetic acid) forms stable complexes with metal ions at <strong>pH 10</strong>. Using <strong>EBT</strong> as an indicator, the color changes from <strong>Wine Red</strong> (Metal-EBT complex) to <strong>Steel Blue</strong> (Free EBT) at the endpoint.</p>
+    
+    <h3>Procedure</h3>
+    <ol>
+        <li>Add 50ml water sample + 2ml Buffer (pH 10) + 2 drops EBT.</li>
+        <li>Titrate against standard EDTA until color changes to blue.</li>
+        <li>Total Hardness = (V × M × 100,000) / Volume of Sample.</li>
+    </ol>
+</div>
+
+<div class="section">
+    <h2>3. Lime-Soda Process</h2>
+    <p>A method to remove hardness by converting soluble salts into insoluble precipitates: CaCO<sub>3</sub> and Mg(OH)<sub>2</sub>.</p>
+    
+    <h3>Numerical Formulas</h3>
+    <div class="formula">
+        <strong>Lime Required:</strong> <br>
+        (74/100) [Temp Ca + 2(Temp Mg) + Perm Mg + CO<sub>2</sub> + H<sup>+</sup> - HCO<sub>3</sub><sup>-</sup>]
+    </div>
+    <div class="formula">
+        <strong>Soda Required:</strong> <br>
+        (106/100) [Perm Ca + Perm Mg + H<sup>+</sup> - HCO<sub>3</sub><sup>-</sup>]
+    </div>
+
+    <h3>Comparison</h3>
+    <ul>
+        <li><strong>Cold Process:</strong> Occurs at room temp; requires coagulants; residual hardness 30-60 ppm.</li>
+        <li><strong>Hot Process:</strong> Occurs near boiling; faster; residual hardness 15-30 ppm.</li>
+    </ul>
+</div>
+
+</body>
+</html>
